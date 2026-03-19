@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'mi_app',
     'Pedroza_app'
+    'Esteban_app'
 ]
 
 MIDDLEWARE = [
